@@ -2,7 +2,7 @@
     {
         "name": "kei_basic_free",
         "description": "",
-        "url": "/live2d-models/mao_pro/runtime/mao_pro.model3.json",
+        "url": "/live2d-models/kei_basic_free/runtime/mao_pro.model3.json",
         "kScale": 0.5,
         "initialXshift": 0,
         "initialYshift": 0,
@@ -28,7 +28,7 @@
         }{
         "name": "Kei_basic_free",
         "description": "",
-        "url": "/live2d-models/mao_pro/runtime/mao_pro.model3.json",
+        "url": "/live2d-models/Kei_basic_free/runtime/mao_pro.model3.json",
         "kScale": 0.5,
         "initialXshift": 0,
         "initialYshift": 0,
